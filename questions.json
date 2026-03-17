@@ -1,0 +1,207 @@
+{
+  "heading": "SE6_Blood Relation Puzzles",
+  "topics": [
+    {
+      "heading": "Blood Relation Puzzles",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "While pointing to a man standing on a stage, Laura said,<br>“He is the brother of the daughter of the wife of my husband.”<br>How is the man on the stage related to Laura?"
+    ],
+    "options": [
+      { "text": "Son" },
+      { "text": "Husband" },
+      { "text": "Cousin" },
+      { "text": "Nephew" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Looking at a man who was receiving an award, Sophia said,<br>“He is the brother of my uncle’s daughter.”<br>What is the relationship of the man to Sophia?"
+    ],
+    "options": [
+      { "text": "Son" },
+      { "text": "Brother-in-law" },
+      { "text": "Nephew" },
+      { "text": "Cousin" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Pointing to a man, a woman said,<br>“His mother is the only daughter of my mother.”<br>How is the woman related to the man?"
+    ],
+    "options": [
+      { "text": "Mother" },
+      { "text": "Daughter" },
+      { "text": "Sister" },
+      { "text": "Grandmother" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Showing a photograph to his friend, David said,<br>“She is the granddaughter of the elder brother of my father.”<br>How is the girl in the photograph related to David?"
+    ],
+    "options": [
+      { "text": "Niece" },
+      { "text": "Sister" },
+      { "text": "Aunt" },
+      { "text": "Sister-in-law" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Pointing to a photograph, Ethan said,<br>“She is the daughter of my grandfather’s only son.”<br>How is Ethan related to the girl in the photograph?"
+    ],
+    "options": [
+      { "text": "Father" },
+      { "text": "Brother" },
+      { "text": "Grandfather" },
+      { "text": "Uncle" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Liam is the brother of Ryan. Olivia is Liam’s sister. Ethan is the brother of Sophie, and Sophie is the daughter of Ryan.<br>Who are cousins to Liam’s children?"
+    ],
+    "options": [
+      { "text": "Ryan and Olivia" },
+      { "text": "Olivia and Ethan" },
+      { "text": "Liam and Ethan" },
+      { "text": "Sophie and Ethan" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Evan is the son of Andrew. Daniel is the son of Barbara. Evan is married to Clara, who is Barbara’s daughter.<br>How is Daniel related to Evan?"
+    ],
+    "options": [
+      { "text": "Brother-in-law" },
+      { "text": "Uncle" },
+      { "text": "Father-in-law" },
+      { "text": "Brother" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "John is the father of Emily. David is the son of Sophia. Michael is John’s brother. Emily is the sister of David.<br>How is Sophia related to Michael?"
+    ],
+    "options": [
+      { "text": "Daughter" },
+      { "text": "Brother-in-law" },
+      { "text": "Husband" },
+      { "text": "Sister-in-law" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Alex is the son of Brian. Catherine, Brian’s sister, has a son Daniel and a daughter Emma. Frank is Daniel’s maternal uncle.<br>How is Alex related to Daniel?"
+    ],
+    "options": [
+      { "text": "Cousin" },
+      { "text": "Nephew" },
+      { "text": "Uncle" },
+      { "text": "Brother" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Robert is the brother of Steven, and Martin is Robert’s father. Jacob is the brother of Lily, and Lily is Steven’s daughter.<br>Who is Jacob’s uncle?"
+    ],
+    "options": [
+      { "text": "Robert" },
+      { "text": "Steven" },
+      { "text": "Martin" },
+      { "text": "None of these" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Nina, who is the daughter of Daniel, says to Olivia:<br>“Your mother Rebecca is the younger sister of my father, who is the third child of George.”<br>How is George related to Olivia?"
+    ],
+    "options": [
+      { "text": "Uncle" },
+      { "text": "Father" },
+      { "text": "Grandfather" },
+      { "text": "Father-in-law" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Peter is the brother of Diana. Xenia is Peter’s sister. Andrew is the brother of Fiona, and Fiona is the daughter of Diana. Mark is Xenia’s father.<br>Who is Andrew’s uncle?"
+    ],
+    "options": [
+      { "text": "Xenia" },
+      { "text": "Peter" },
+      { "text": "Fiona" },
+      { "text": "Mark" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A woman is walking with a boy when another woman asks about their relationship. She replies:<br>“My maternal uncle and his maternal uncle’s maternal uncle are brothers.”<br>How is the boy related to the woman?"
+    ],
+    "options": [
+      { "text": "Nephew" },
+      { "text": "Brother-in-law" },
+      { "text": "Son" },
+      { "text": "Grandson" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Six children are playing basketball: Liam, Noah, Oliver, Maya, Nina, and Zoe.<br>Liam and Noah are brothers.<br>Zoe is Noah’s sister.<br>Oliver is the only son of Liam’s uncle.<br>Maya and Nina are the daughters of the brother of Oliver’s father.<br>How many girls are there among the players?"
+    ],
+    "options": [
+      { "text": "Two" },
+      { "text": "Three" },
+      { "text": "Four" },
+      { "text": "Five" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A family group at a reunion includes a grandfather, a father, a mother, three daughters and their husbands. Each of the three daughters has two sons and one daughter.<br>How many male members are there in total?"
+    ],
+    "options": [
+      { "text": "12" },
+      { "text": "10" },
+      { "text": "8" },
+      { "text": "6" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
